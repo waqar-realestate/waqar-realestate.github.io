@@ -7,6 +7,19 @@
   onScroll();
   addEventListener('scroll', onScroll, {passive: true});
 
+  /* WhatsApp button: keep it off the hero image, reveal it once the hero is behind */
+  const fab = document.querySelector('.wa-fab');
+  if (fab) {
+    const hero = document.querySelector('.hero');
+    const fabToggle = () => {
+      const limit = hero ? hero.offsetHeight - 90 : 220;
+      fab.classList.toggle('is-on', window.scrollY > limit);
+    };
+    fabToggle();
+    addEventListener('scroll', fabToggle, {passive: true});
+    addEventListener('resize', fabToggle);
+  }
+
   /* drawer */
   const burger = document.querySelector('.burger');
   const drawer = document.querySelector('.drawer');
