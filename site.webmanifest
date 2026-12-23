@@ -1,0 +1,15 @@
+{
+  "name": "Waqar Real Estate",
+  "short_name": "Waqar",
+  "description": "Waqar Real Estate: trust before real estate.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/ar/",
+  "display": "standalone",
+  "background_color": "#08090A",
+  "theme_color": "#08090A",
+  "icons": [
+    {"src": "/assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png"},
+    {"src": "/assets/img/favicon.png", "sizes": "48x48", "type": "image/png"}
+  ]
+}
